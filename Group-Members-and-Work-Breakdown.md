@@ -1,5 +1,3 @@
-# Group Members and Work Breakdown
-
 ## Day 1 
 * User_auth, navbar, splashpage with filter
 
