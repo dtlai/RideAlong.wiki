@@ -1,3 +1,9 @@
+## Group Members
+* Nathan Luu
+* Linda Xiao
+* Michael Lau
+* David Lai
+
 ## Day 1 
 * User_auth, navbar, splashpage with filter
 
